@@ -1,3 +1,27 @@
+# Lekya Logistics - Delivery Management System
+
+Environment variables required (set in Vercel or .env.local):
+
+Public Firebase:
+- NEXT_PUBLIC_FIREBASE_API_KEY
+- NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+- NEXT_PUBLIC_FIREBASE_DATABASE_URL
+- NEXT_PUBLIC_FIREBASE_PROJECT_ID
+- NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+- NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+- NEXT_PUBLIC_FIREBASE_APP_ID
+
+Server-side:
+- WHATSAPP_GRAPH_TOKEN
+- WHATSAPP_PHONE_NUMBER_ID
+- SMS_API_URL
+- SMS_API_KEY
+
+Scripts:
+- `npm run dev` — local development
+- `npm run build && npm start` — production
+- `npm run vercel-deploy` — deploy to Vercel (relies on VERCEL_TOKEN)
+
 # AI-Generated Project
 
 This project was automatically generated using AI-powered code generation tools.

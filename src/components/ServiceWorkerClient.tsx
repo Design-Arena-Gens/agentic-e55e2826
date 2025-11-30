@@ -1,0 +1,16 @@
+"use client";
+import { useEffect } from 'react';
+
+export default function ServiceWorkerClient() {
+  useEffect(() => {
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker
+        .register('/sw.js')
+        .catch(() => {
+          // no-op
+        });
+    }
+  }, []);
+  return null;
+}
+
